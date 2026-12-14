@@ -5,4 +5,5 @@ joe = [
     "integrator",
     "product",
     "requester",
+    "reviewer",
 ]
