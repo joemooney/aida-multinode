@@ -517,6 +517,7 @@ allowed_hosts = [
   "api.openai.com", "chatgpt.com", "auth.openai.com",
   "static.crates.io", "index.crates.io", "crates.io",
   "registry.npmjs.org",
+  "gitlab.joemooney.com",
 ]
 
 # aida:project-capabilities (STORY-1467)
@@ -536,3 +537,7 @@ footprint = "full"
 
 [agents]
 enabled = ["claude", "codex", "antigravity"]
+
+[contained.vendors]
+antigravity = "none"
+codex = "native"
