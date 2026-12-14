@@ -7,3 +7,4 @@ joe = [
     "requester",
     "reviewer",
 ]
+"joe.mooney" = ["advisor"]
